@@ -1,0 +1,36 @@
+* {
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height : 100%;
+    width : 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    line-height: 1.6;
+}
+
+.photo {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+hr {
+    width: 40%;
+    margin: 15px 0;
+}
+
+a {
+    text-decoration: none;
+    color: blue;
+}
